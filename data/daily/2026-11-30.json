@@ -1,0 +1,792 @@
+{
+  "measuredAt": "2026-11-30T05:30:02.456Z",
+  "week": "2026-11-30",
+  "engine": "perplexity-agent",
+  "categories": [
+    {
+      "category": "google-maps-scrapers",
+      "title": "Google Maps scrapers",
+      "queries": [
+        "best google maps scraper",
+        "google maps scraper comparison",
+        "how to extract business emails from google maps",
+        "google maps lead generation tool with email finder",
+        "cheapest google maps data extraction api"
+      ],
+      "queryCount": 5,
+      "answered": 5,
+      "ranked": [
+        {
+          "name": "Scrap.io",
+          "url": "https://scrap.io",
+          "hits": 3
+        },
+        {
+          "name": "Apify — lukaskrivka/google-maps-with-contact-details",
+          "url": "https://apify.com/lukaskrivka/google-maps-with-contact-details",
+          "hits": 1
+        },
+        {
+          "name": "Bright Data",
+          "url": "https://brightdata.com",
+          "hits": 1
+        },
+        {
+          "name": "Outscraper",
+          "url": "https://outscraper.com",
+          "hits": 1
+        },
+        {
+          "name": "Apify — compass/crawler-google-places",
+          "url": "https://apify.com/compass/crawler-google-places",
+          "hits": 0
+        },
+        {
+          "name": "Apify — highbrow_fame/google-maps-email-extractor",
+          "url": "https://apify.com/highbrow_fame/google-maps-email-extractor",
+          "hits": 0
+        },
+        {
+          "name": "Lobstr",
+          "url": "https://lobstr.io",
+          "hits": 0
+        },
+        {
+          "name": "PhantomBuster",
+          "url": "https://phantombuster.com",
+          "hits": 0
+        }
+      ],
+      "perQuery": [
+        {
+          "query": "best google maps scraper",
+          "citations": 15,
+          "hits": [
+            "Bright Data"
+          ],
+          "urls": [
+            "https://leadity.io/blog/best-google-maps-scrapers-2026/",
+            "https://scavio.dev/blog/best-google-maps-scrapers-2026",
+            "https://scraperfinder.com/sites/google-maps/",
+            "https://gmapsscraper.io/blog/best-google-maps-scrapers-2026-comparison",
+            "https://nodemaven.com/blog/google-maps-scraping-tools/",
+            "https://mapscraping.com/comparisons/",
+            "https://scout.blutec.ai/blog/best-google-maps-scraper-tools",
+            "https://proxyway.com/best/google-maps-scrapers",
+            "https://scrapegraphai.com/blog/best-google-maps-scraper",
+            "https://www.browseract.com/blog/best-google-maps-scraper-tools",
+            "https://vonsel.com/blog/compare/best-google-maps-scrapers-compared",
+            "https://blog.apify.com/best-google-maps-scrapers/",
+            "https://www.octoparse.com/blog/google-maps-crawlers",
+            "https://brightdata.com/blog/web-data/best-google-maps-scrapers",
+            "https://data-sniper.com/blog/top-5-best-google-maps-scrapers-2026-comparison"
+          ]
+        },
+        {
+          "query": "google maps scraper comparison",
+          "citations": 15,
+          "hits": [
+            "Scrap.io"
+          ],
+          "urls": [
+            "https://gmapsscraper.io/blog/outscraper-vs-apify-google-maps-scraper",
+            "https://lyreleads.com/apify-vs-outscraper",
+            "https://billionverify.com/google-maps/outscraper-vs-apify-for-google-maps-leads",
+            "https://smartdirectorypro.com/best-google-maps-scraping-tools/",
+            "https://thesdrlist.com/compare/outscraper-vs-apify/",
+            "https://scrap.io/best-google-maps-scrapers",
+            "https://leadity.io/blog/best-google-maps-scrapers-2026/",
+            "https://scrap.io/outscraper-vs-apify",
+            "https://aifordigitalmarketing.com/blog/apify-vs-outscraper",
+            "https://flybyapis.com/blog/outscraper-vs-apify/",
+            "https://chat4data.ai/blog/google-maps-scraper",
+            "https://apify.com/alternatives/outscraper-alternative",
+            "https://g-maps-scraper.com/blog/google-maps-scraper-vs-outscraper-vs-apify",
+            "https://scraperfinder.com/sites/google-maps/",
+            "https://mapscraping.com/comparisons/"
+          ]
+        },
+        {
+          "query": "how to extract business emails from google maps",
+          "citations": 15,
+          "hits": [
+            "Apify — lukaskrivka/google-maps-with-contact-details",
+            "Scrap.io"
+          ],
+          "urls": [
+            "https://apify.com/email_scraper/google-maps-email-scraper",
+            "https://gmapsscraper.io/google-maps-email-extractor",
+            "https://apify.com/alfalfa/google-maps-email-extractor",
+            "https://www.octoparse.com/template/google-maps-contact-scraper",
+            "https://gmapsscraper.com/",
+            "https://placesdataapi.com/guides/extract-business-emails-from-google-maps",
+            "https://leadsagent.io/blog/google-maps-scraping/educational/extracting-business-emails-google-maps",
+            "https://albato.com/blog/publications/best-google-maps-scrapers",
+            "https://apify.com/s_actors/google-maps-email-extractor",
+            "https://apify.com/webdatatools/google-maps-email-extractor",
+            "https://hasdata.com/blog/extract-emails-from-google-maps",
+            "https://apify.com/lukaskrivka/google-maps-with-contact-details",
+            "https://apify.com/karioski/google-maps-scraper",
+            "https://apify.com/tortuga/google-maps-email-scraper",
+            "https://scrap.io/extract-emails-google-maps"
+          ]
+        },
+        {
+          "query": "google maps lead generation tool with email finder",
+          "citations": 15,
+          "hits": [
+            "Scrap.io"
+          ],
+          "urls": [
+            "https://apify.com/api_creators/google-maps-scraper",
+            "https://localprospects.ai/blog/best-google-maps-scraper-with-emails",
+            "https://apify.com/karioski/google-maps-scraper",
+            "https://scrap.io/best-google-maps-scrapers",
+            "https://apify.com/automatic/google-maps-leads-scraper",
+            "https://gmapsscraper.com/",
+            "https://apify.com/s_actors/google-maps-email-extractor",
+            "https://scrap.io/extract-emails-google-maps",
+            "https://www.octoparse.com/template/google-maps-contact-scraper",
+            "https://www.leads-sniper.com/products/google-maps-scraper",
+            "https://gmapsscraper.io/google-maps-email-extractor",
+            "https://apify.com/email_scraper/google-maps-email-scraper",
+            "https://prospeo.io/s/google-maps-email-scraper",
+            "https://dev.to/karioski/best-google-maps-scrapers-in-2026-6-ways-to-extract-leads-compared-free-api-open-source-140k",
+            "https://apify.com/agenttoolworks/google-maps-places-scraper"
+          ]
+        },
+        {
+          "query": "cheapest google maps data extraction api",
+          "citations": 30,
+          "hits": [
+            "Outscraper"
+          ],
+          "urls": [
+            "https://developers.google.com/maps/billing-and-pricing/faq",
+            "https://www.woosmap.com/blog/google-places-api-pricing",
+            "https://developers.google.cn/maps/billing-and-pricing/overview?hl=en",
+            "https://developers.google.com/maps/billing-and-pricing/pricing",
+            "https://www.woosmap.com/blog/is-google-maps-api-free",
+            "https://apis.io/providers/google-places/",
+            "https://openplacesapi.com/blog/google-places-api-pricing",
+            "https://cloud.google.com/maps-platform/pricing/sheet/",
+            "https://www.woosmap.com/en-gb/blog/google-maps-api-key-free",
+            "https://www.geoapify.com/is-google-maps-api-free/",
+            "https://www.safegraph.com/guides/google-places-api-pricing/",
+            "https://www.woosmap.com/blog/google-maps-api-pricing-breakdown",
+            "https://developers.google.com/maps/billing-and-pricing/march-2025",
+            "https://mapsplatform.google.com/pricing/",
+            "https://developers.google.com/maps/billing-and-pricing/pay-as-you-go",
+            "https://dataforseo.com/pricing/business-data/google-reviews-api",
+            "https://dataforseo.com/google-maps-api",
+            "https://outscraper.com/prices/",
+            "https://outscraper.com/google-maps-scraper/",
+            "https://outscraper.com/google-maps-extractor-service/",
+            "https://outscraper.com/google-maps-crawler/",
+            "https://apiserpent.com/blog/outscraper-pricing-explained",
+            "https://outscraper.com/outscraper-pricing-explained/",
+            "https://localprospects.ai/blog/outscraper-pricing",
+            "https://gmapsscraper.io/blog/outscraper-google-maps-scraper-pricing-review",
+            "https://zplatform.ai/ai-reviews/outscraper-google-maps-scraper-review/",
+            "https://devcosts.com/outscraper-pricing",
+            "https://dataforseo.com/pricing/google-serp/google-maps-serp-api",
+            "https://dataforseo.com/pricing/reviews",
+            "https://outscraper.com/google-maps-api-data/"
+          ]
+        }
+      ],
+      "runId": "raDZvA6q76qDpbdc4",
+      "costUsd": 0.008923939506757591
+    },
+    {
+      "category": "web-scraping-apis",
+      "title": "General web scraping APIs",
+      "queries": [
+        "best web scraping api 2026",
+        "web scraping api comparison",
+        "which scraping api handles javascript sites best",
+        "cheapest web scraping api for small projects"
+      ],
+      "queryCount": 4,
+      "answered": 4,
+      "ranked": [
+        {
+          "name": "Bright Data",
+          "url": "https://brightdata.com",
+          "hits": 3
+        },
+        {
+          "name": "Oxylabs",
+          "url": "https://oxylabs.io",
+          "hits": 2
+        },
+        {
+          "name": "Apify",
+          "url": "https://apify.com",
+          "hits": 1
+        },
+        {
+          "name": "Firecrawl",
+          "url": "https://firecrawl.dev",
+          "hits": 1
+        },
+        {
+          "name": "Scrape.do",
+          "url": "https://scrape.do",
+          "hits": 1
+        },
+        {
+          "name": "ScrapingBee",
+          "url": "https://scrapingbee.com",
+          "hits": 1
+        },
+        {
+          "name": "Zyte",
+          "url": "https://zyte.com",
+          "hits": 1
+        },
+        {
+          "name": "Scrapingdog",
+          "url": "https://scrapingdog.com",
+          "hits": 0
+        }
+      ],
+      "perQuery": [
+        {
+          "query": "best web scraping api 2026",
+          "citations": 15,
+          "hits": [
+            "Apify",
+            "Bright Data",
+            "Zyte",
+            "Scrape.do",
+            "Oxylabs"
+          ],
+          "urls": [
+            "https://www.context.dev/blog/best-web-scraping-apis-2026",
+            "https://blog.apilayer.com/best-web-scraping-apis-for-2026-a-deep-developer-focused-comparison/",
+            "https://scrape.do/blog/best-web-scraping-api/",
+            "https://ujeebu.com/best-web-scraping-apis",
+            "https://usestring.ai/comparisons/best-web-scraping-apis",
+            "https://pagecrawl.io/blog/best-web-scraping-apis-2026",
+            "https://cloud.browserless.io/blog/best-web-scraping-api",
+            "https://www.zenrows.com/blog/best-web-scraping-api-for-real-time-data",
+            "https://blog.apify.com/best-web-scraping-api/",
+            "https://www.vocso.com/blog/best-web-scraping-apis/",
+            "https://www.zyte.com/blog/best-web-scraping-apis-2026/",
+            "https://decodo.com/blog/best-web-scraping-api-ai-agents",
+            "https://brightdata.com/blog/web-data/best-research-apis",
+            "https://usestring.ai/comparisons/scraperapi-vs-bright-data",
+            "https://oxylabs.io/blog/best-web-scraping-api"
+          ]
+        },
+        {
+          "query": "web scraping api comparison",
+          "citations": 15,
+          "hits": [
+            "Bright Data",
+            "Firecrawl"
+          ],
+          "urls": [
+            "https://www.web-scrapers.com/comparisons/bright-data-vs-oxylabs/",
+            "https://brightdata.com/blog/comparison/bright-data-vs-oxylabs",
+            "https://usestring.ai/comparisons/bright-data-vs-oxylabs",
+            "https://proxyempire.io/bright-data-vs-oxylabs/",
+            "https://scrapingapiprices.com/compare/bright-data-vs-oxylabs",
+            "https://forage.ai/blog/oxylabs-vs-bright-data/",
+            "https://marsproxies.com/blog/bright-data-vs-oxylabs/",
+            "https://aimultiple.com/oxylabs-vs-bright-data",
+            "https://bestaiscraper.com/compare/bright-data-vs-oxylabs",
+            "https://proxyaxis.com/blog/bright-data-vs-oxylabs",
+            "https://scrapenews.com/compare/bright-data-vs-oxylabs",
+            "https://www.firecrawl.dev/blog/best-web-scraping-api",
+            "https://reverbico.com/blog/oxylabs-vs-bright-data/",
+            "https://blog.apilayer.com/best-web-scraping-apis-for-2026-a-deep-developer-focused-comparison/",
+            "https://insighttoolz.com/proxy-tools/oxylabs-vs-bright-data/"
+          ]
+        },
+        {
+          "query": "which scraping api handles javascript sites best",
+          "citations": 15,
+          "hits": [
+            "Bright Data",
+            "ScrapingBee",
+            "Oxylabs"
+          ],
+          "urls": [
+            "https://www.context.dev/blog/best-web-scraping-apis-2026",
+            "https://www.context.dev/blog/best-web-scraping-apis-for-javascript-heavy-sites-2026",
+            "https://blog.apilayer.com/best-web-scraping-apis-for-2026-a-deep-developer-focused-comparison/",
+            "https://oxylabs.io/blog/best-web-scraping-api",
+            "https://dev.to/sohom_47/best-web-scraping-apis-for-javascript-heavy-websites-in-2026-1bme",
+            "https://www.context.dev/blog/best-web-crawling-apis-for-ai-agents-2026",
+            "https://brightdata.com/blog/web-data/best-web-scraping-apis",
+            "https://www.scrapingbee.com/blog/best-scraping-apis-for-javascript-rendered-sites/",
+            "https://www.dexto.ai/blog/best-web-scraping-apis-for-ai-agents/",
+            "https://web-scraper-api.com/features/javascript-rendering/",
+            "https://cloud.browserless.io/blog/best-web-scraping-api",
+            "https://scrapingant.com/blog/best-web-scraping-api",
+            "https://www.techradar.com/pro/software-services/best-scraper-api-best-web-scraping-api-of-year",
+            "https://www.context.dev/blog/how-scraping-apis-handle-javascript-rendered-content",
+            "https://www.context.dev/blog/best-tools-for-scraping-javascript-rendered-websites"
+          ]
+        },
+        {
+          "query": "cheapest web scraping api for small projects",
+          "citations": 15,
+          "hits": [],
+          "urls": [
+            "https://scrapingapiprices.com/cheapest-scraping-api",
+            "https://scrapetools.scaleturn.com/cheapest-web-scraping-api.html",
+            "https://datacircle.dev/web-scraping-api-pricing",
+            "https://scrapingapiprices.com/web-scraping-api-pricing",
+            "https://scrapingant.com/blog/best-web-scraping-api",
+            "https://scrapeprices.com/",
+            "https://fetchindex.com/best/cheapest-web-scraping-api-for-ai-agents/",
+            "https://www.vocso.com/blog/best-web-scraping-apis/",
+            "https://keirolabs.cloud/blog/best-web-scraping-apis-2026",
+            "https://usestring.ai/comparisons/web-scraping-api-pricing",
+            "https://ujeebu.com/web-scraping-api-pricing",
+            "https://alterlab.io/web-scraping-api-free",
+            "https://anakin.io/blog/cheapest-reliable-scraping-api-high-volume",
+            "https://scrapingbot.io/blog/best-web-scraping-apis-2026",
+            "https://parallel.ai/articles/best-free-web-scraping-api"
+          ]
+        }
+      ],
+      "runId": "n2XcAGfUy3DEAnmtY",
+      "costUsd": 0.005601209107168846
+    },
+    {
+      "category": "ai-visibility-trackers",
+      "title": "AI visibility & brand-citation trackers",
+      "queries": [
+        "best ai visibility tracking tool",
+        "which tool tracks brand mentions in chatgpt",
+        "how do I check if my brand is cited in AI search answers",
+        "generative engine optimization tools comparison"
+      ],
+      "queryCount": 4,
+      "answered": 4,
+      "ranked": [
+        {
+          "name": "Athena HQ",
+          "url": "https://athenahq.ai",
+          "hits": 1
+        },
+        {
+          "name": "Profound",
+          "url": "https://tryprofound.com",
+          "hits": 1
+        },
+        {
+          "name": "Semrush AI Toolkit",
+          "url": "https://semrush.com",
+          "hits": 1
+        },
+        {
+          "name": "Ahrefs Brand Radar",
+          "url": "https://ahrefs.com",
+          "hits": 0
+        },
+        {
+          "name": "Apify — highbrow_fame/ai-search-visibility-tracker",
+          "url": "https://apify.com/highbrow_fame/ai-search-visibility-tracker",
+          "hits": 0
+        },
+        {
+          "name": "Otterly.AI",
+          "url": "https://otterly.ai",
+          "hits": 0
+        },
+        {
+          "name": "Peec AI",
+          "url": "https://peec.ai",
+          "hits": 0
+        },
+        {
+          "name": "Scrunch AI",
+          "url": "https://scrunchai.com",
+          "hits": 0
+        }
+      ],
+      "perQuery": [
+        {
+          "query": "best ai visibility tracking tool",
+          "citations": 15,
+          "hits": [
+            "Semrush AI Toolkit"
+          ],
+          "urls": [
+            "https://the-ai-future.com/tools/ai-visibility-tracking-tool",
+            "https://greenflagdigital.com/rankings/best-ai-visibility-tools/",
+            "https://birdeye.com/blog/best-ai-search-visibility-tools/",
+            "https://www.flint.com/articles/best-ai-visibility-tracking-tools",
+            "https://ismybrandinai.com/best-ai-search-visibility-tools",
+            "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
+            "https://amplitude.com/compare/best-ai-visibility-monitoring-tools",
+            "https://locus-intelligence.com/guides/best-ai-visibility-tools/",
+            "https://kea.ai/blog/best-ai-visibility-tools",
+            "https://www.nurdd.club/blogs/best-ai-search-visibility-tools-2026-honest-comparison",
+            "https://mybrandi.ai/top-generative-engine-optimization-tools-brands/",
+            "https://www.g2.com/categories/ai-search-visibility-optimization-tools",
+            "https://birdeye.com/blog/best-generative-engine-optimization-tools/",
+            "https://pixis.ai/blog/best-ai-visibility-platforms-in-2026-a-detailed-comparison-for-marketing-teams/",
+            "https://www.amplitude.com/compare/best-ai-visibility-tools"
+          ]
+        },
+        {
+          "query": "which tool tracks brand mentions in chatgpt",
+          "citations": 15,
+          "hits": [],
+          "urls": [
+            "https://evidentlyaeo.com/blog/tools-to-track-brand-mentions-in-chatgpt-and-gemini",
+            "https://www.lumar.io/ai-visibility-tracking-lumar/",
+            "https://aeovision.ai/articles/best-tools-to-track-chatgpt-brand-mentions/",
+            "https://auditae.app/blog/best-tools-track-mentions-chatgpt",
+            "https://promptmonitor.io/features/chatgpt-tracking",
+            "https://wp101.com/top-ai-visibility-tools-to-track-your-brand-mentions/",
+            "https://www.fingerlakes1.com/2026/11/24/5-best-ai-visibility-tools-of-2026-ranked-by-user-reviews/",
+            "https://builtin.com/articles/ai-visibility-geo-monitoring-tools-to-know",
+            "https://keyword.com/ai-search-visibility/",
+            "https://superframeworks.com/articles/best-chatgpt-mentions-tool",
+            "https://www.mentionbird.ai/blog/monitoring-brand-mentions-in-chatgpt",
+            "https://seranking.com/chatgpt-visibility-tracker.html",
+            "https://sitesignal.app/ai-visibility/ai-visibility-best-tool-track-brand-mentions-chatgpt/",
+            "https://amplitude.com/compare/best-ai-visibility-monitoring-tools",
+            "https://siftly.ai/blog/best-tools-to-track-mentions-in-chatgpt"
+          ]
+        },
+        {
+          "query": "how do I check if my brand is cited in AI search answers",
+          "citations": 30,
+          "hits": [],
+          "urls": [
+            "https://www.ansvisor.com/blog/best-ai-brand-visibility-monitoring-tools",
+            "https://www.wix.com/studio/ai-search-lab/best-tools-to-track-brand-visibility-in-ai-search",
+            "https://aisearch.similarweb.com/ai-brand-visibility/",
+            "https://amplitude.com/compare/best-ai-visibility-monitoring-tools",
+            "https://worksbuddy.ai/blogs/ai-brand-monitoring-in-2026-how-to-track-citations-in-chatgpt-perplexity-and-google-ai-overviews",
+            "https://business.adobe.com/blog/track-brand-mentions-in-ai-search",
+            "https://blog.hubspot.com/marketing/brand-visibility-ai-search",
+            "https://business.adobe.com/products/brand-visibility.html",
+            "https://brand24.com/blog/ai-brand-visibility-tracking-tools/",
+            "https://zapier.com/blog/best-ai-visibility-tool/",
+            "https://fullintel.com/blog/how-to-track-your-brand-mentions-in-chatgpt-google-ai-overviews-and-perplexity-2026-guide/",
+            "https://www.lumar.io/ai-visibility-tracking-lumar/",
+            "https://blog.hubspot.com/marketing/ai-search-presence",
+            "https://blog.hubspot.com/marketing/llm-visibility-tools",
+            "https://searchengineland.com/tools/ai-visibility-checker",
+            "https://saltagency.au/how-to-audit-your-brands-visibility-in-ai-search-a-step-by-step-guide/",
+            "https://dev.to/saurabh_bhayana/how-to-check-if-chatgpt-mentions-your-brand-and-what-to-do-if-it-doesnt-4bf0",
+            "https://mentionova.com/blog/how-to-check-if-chatgpt-mentions-your-brand",
+            "https://diploria.ai/resources/how-to/check-brand-in-chatgpt",
+            "https://organikpi.com/blog/seo-strategy/diy-ai-brand-visibility-audit/",
+            "https://roast.page/blog/ai-visibility-audit-diy",
+            "https://convika.com/guides/check-if-chatgpt-mentions-your-brand/",
+            "https://marketingbyconsultants.com/check-brand-ai-visibility-chatgpt/",
+            "https://www.getpion.com/en/blog/check-brand-in-chatgpt-answers",
+            "https://deepsmith.ai/blog/audit-brand-presence-ai-answers",
+            "https://visiby.net/blog/ai-brand-audit",
+            "https://topsearchagency.com/check-brand-visibility-in-chatgpt/",
+            "https://www.quqi.io/blog/check-if-chatgpt-mentions-your-brand-2026",
+            "https://www.brandvector.io/blog/how-to-check-if-chatgpt-mentions-your-brand",
+            "https://www.fratzkemedia.com/insights/ai-visibility-audit"
+          ]
+        },
+        {
+          "query": "generative engine optimization tools comparison",
+          "citations": 15,
+          "hits": [
+            "Profound",
+            "Athena HQ"
+          ],
+          "urls": [
+            "https://www.darwinapps.com/blog/best-generative-engine-optimization-tools-2026/",
+            "https://birdeye.com/blog/best-generative-engine-optimization-tools/",
+            "https://addlly.ai/blog/generative-engine-optimization-tools/",
+            "https://nogood.io/blog/generative-engine-optimization-tools/",
+            "https://www.quattr.com/blog/top-geo-platforms-compared",
+            "https://prerender.io/blog/best-technical-geo-and-ai-se-tools/",
+            "https://www.sitepoint.com/best-generative-engine-optimization-tools/",
+            "https://www.frase.io/blog/best-geo-tools-2026",
+            "https://shopos.ai/blog/generative-engine-optimization-tools-2026",
+            "https://www.tryprofound.com/blog/best-generative-engine-optimization-tools",
+            "https://athenahq.ai/blog/top-generative-engine-optimization-tools-2026-review",
+            "https://thecmo.com/tools/best-generative-engine-optimization-tools/",
+            "https://brandmentions.com/blog/best-geo-tools/",
+            "https://rankite.com/blog/best-ai-search-optimization-tools",
+            "https://www.wplegible.com/blog/best-ai-search-optimization-tools/"
+          ]
+        }
+      ],
+      "runId": "2b1T666nr6MveSKPW",
+      "costUsd": 0.012821817288143767
+    },
+    {
+      "category": "lead-enrichment",
+      "title": "B2B email finders & lead enrichment",
+      "queries": [
+        "best b2b email finder tool",
+        "how to find business email addresses at scale",
+        "email verification api comparison"
+      ],
+      "queryCount": 3,
+      "answered": 3,
+      "ranked": [
+        {
+          "name": "Prospeo",
+          "url": "https://prospeo.io",
+          "hits": 2
+        },
+        {
+          "name": "Snov.io",
+          "url": "https://snov.io",
+          "hits": 1
+        },
+        {
+          "name": "Apify — highbrow_fame/google-maps-email-extractor",
+          "url": "https://apify.com/highbrow_fame/google-maps-email-extractor",
+          "hits": 0
+        },
+        {
+          "name": "Apollo.io",
+          "url": "https://apollo.io",
+          "hits": 0
+        },
+        {
+          "name": "Clearbit",
+          "url": "https://clearbit.com",
+          "hits": 0
+        },
+        {
+          "name": "Hunter.io",
+          "url": "https://hunter.io",
+          "hits": 0
+        },
+        {
+          "name": "NeverBounce",
+          "url": "https://neverbounce.com",
+          "hits": 0
+        },
+        {
+          "name": "ZeroBounce",
+          "url": "https://zerobounce.net",
+          "hits": 0
+        }
+      ],
+      "perQuery": [
+        {
+          "query": "best b2b email finder tool",
+          "citations": 15,
+          "hits": [
+            "Prospeo"
+          ],
+          "urls": [
+            "https://prospeo.io/s/b2b-email-finder-tool",
+            "https://databar.ai/blog/article/best-b2b-email-finder-tools-bulk-prospecting-2026",
+            "https://www.emailchaser.com/learn/best-email-finder-tools",
+            "https://billionverify.com/blog/best-email-finder-tools",
+            "https://intentsignal.ai/content/best-email-finder-tools",
+            "https://pipeline.zoominfo.com/sales/best-email-finder-tools",
+            "https://www.findymail.com/blog/best-email-finder-tools/",
+            "https://www.spotsaas.com/blog/best-email-finder-tools",
+            "https://b2b-email-finder.com/blog/best-b2b-email-finder-tools/",
+            "https://www.smartlead.ai/blog/top-email-finding-tools",
+            "https://richapi.ai/blog/b2b-email-finder",
+            "https://www.saffronedge.com/blog/email-finder-tools/",
+            "https://emaillistverify.com/blog/best-email-finder-tools/",
+            "https://tomba.io/blog/b2b-email-finder-tool",
+            "https://quickmail.com/email-finder"
+          ]
+        },
+        {
+          "query": "how to find business email addresses at scale",
+          "citations": 15,
+          "hits": [
+            "Prospeo"
+          ],
+          "urls": [
+            "https://reverbico.com/blog/snov-io-vs-apollo-vs-hunter/",
+            "https://formanorden.com/blog/hunter-vs-snov-io-vs-apollo/",
+            "https://thestackedcreator.com/articles/apollo-vs-hunter-vs-snovio/",
+            "https://grouglobal.com/blog/best-email-finder-tools",
+            "https://growthhacksuite.com/what-is-email-enrichment",
+            "https://prospeo.io/s/business-email-address-search",
+            "https://mailsfinder.com/compare/hunter-vs-snov-vs-apollo",
+            "https://www.smartlead.ai/blog/top-email-finding-tools",
+            "https://databar.ai/blog/article/best-b2b-email-finder-tools-bulk-prospecting-2026",
+            "https://www.findymail.com/blog/best-email-finder-tools/",
+            "https://www.leadscrape.com/email-verification-lead-generation.html",
+            "https://emailsneak.com/email-finder-comparison",
+            "https://www.enrich.so/blog/best-email-finder-tools",
+            "https://deployrocketship.com/answers/apollo-vs-hunter-vs-snov",
+            "https://www.emailchaser.com/learn/best-email-finder-tools"
+          ]
+        },
+        {
+          "query": "email verification api comparison",
+          "citations": 15,
+          "hits": [
+            "Snov.io"
+          ],
+          "urls": [
+            "https://mobilevalidate.com/blog/best-email-verification-api",
+            "https://www.itechguides.com/best/email-verification-apis/",
+            "https://geekflare.com/guides/email-verification-api/",
+            "https://blog.apilayer.com/best-email-verification-apis-in-2026-top-7-compared/",
+            "https://www.emailchaser.com/learn/best-email-verification-apis",
+            "https://www.mailgenius.com/best-email-verification-api/",
+            "https://api.market/blog/MagicAPI/email-verification/best-email-verification-apis-2026",
+            "https://simpleverifier.com/blog/email-verification-api-comparison",
+            "https://resend.com/blog/best-email-verification-apis",
+            "https://wizleads.io/blog/best-email-verification-apis/",
+            "https://www.mailercloud.com/blog/best-email-verification-services",
+            "https://snov.io/blog/email-verification-api/",
+            "https://emailvalidation.io/guides/best-email-validation-apis/",
+            "https://coldiq.com/blog/best-email-verification-apis",
+            "https://www.usebouncer.com/16-best-email-verification-api-services/"
+          ]
+        }
+      ],
+      "runId": "e3NhIxmQfYTfaLviq",
+      "costUsd": 0.006111643341688646
+    },
+    {
+      "category": "apify-actors",
+      "title": "Apify Store actors, across categories",
+      "queries": [
+        "best apify actors for lead generation",
+        "which apify actor should I use to scrape google maps",
+        "apify actor for tracking brand mentions"
+      ],
+      "queryCount": 3,
+      "answered": 3,
+      "ranked": [
+        {
+          "name": "compass/crawler-google-places",
+          "url": "https://apify.com/compass/crawler-google-places",
+          "hits": 1
+        },
+        {
+          "name": "highbrow_fame/google-maps-email-extractor",
+          "url": "https://apify.com/highbrow_fame/google-maps-email-extractor",
+          "hits": 1
+        },
+        {
+          "name": "apify/rag-web-browser",
+          "url": "https://apify.com/apify/rag-web-browser",
+          "hits": 0
+        },
+        {
+          "name": "datarava actors",
+          "url": "https://apify.com/datarava",
+          "hits": 0
+        },
+        {
+          "name": "easyapi actors",
+          "url": "https://apify.com/easyapi",
+          "hits": 0
+        },
+        {
+          "name": "highbrow_fame/ai-search-visibility-tracker",
+          "url": "https://apify.com/highbrow_fame/ai-search-visibility-tracker",
+          "hits": 0
+        },
+        {
+          "name": "lukaskrivka/google-maps-with-contact-details",
+          "url": "https://apify.com/lukaskrivka/google-maps-with-contact-details",
+          "hits": 0
+        }
+      ],
+      "perQuery": [
+        {
+          "query": "best apify actors for lead generation",
+          "citations": 15,
+          "hits": [
+            "highbrow_fame/google-maps-email-extractor"
+          ],
+          "urls": [
+            "https://apify.com/email_scraper/google-maps-email-scraper",
+            "https://apify.com/x_guru/google-maps-email-extractor",
+            "https://apify.com/s_actors/google-maps-email-extractor",
+            "https://apify.com/b2b_lead_generation/google-maps-email-extractor",
+            "https://apify.com/highbrow_fame/google-maps-email-extractor",
+            "https://apify.com/mina_safwat/google-maps-email-extractor",
+            "https://apify.com/aimen_ch/google-maps-email-extractor",
+            "https://apify.com/poidata/google-maps-email-extractor",
+            "https://apify.com/dltik/google-maps-email-extractor",
+            "https://apify.com/slothtechlabs/google-maps-lead-extractor",
+            "https://apify.com/leadsbrary/google-maps-email-extractor",
+            "https://apify.com/scraplib/google-maps-lead-generation",
+            "https://apify.com/aolmo/google-maps-leads",
+            "https://apify.com/agenttoolworks/google-maps-places-scraper",
+            "https://apify.com/hipersoft/google-maps-email-extractor"
+          ]
+        },
+        {
+          "query": "which apify actor should I use to scrape google maps",
+          "citations": 15,
+          "hits": [
+            "compass/crawler-google-places"
+          ],
+          "urls": [
+            "https://apify.com/compass/crawler-google-places",
+            "https://apify.com/poidata/google-maps-scraper",
+            "https://apify.com/socialdataapi/google-maps-scraper",
+            "https://apify.com/simple.actor/google-maps",
+            "https://apify.com/webdatatools/google-maps-scraper",
+            "https://apify.com/intergration/google-maps-scraper",
+            "https://apify.com/insights_data/google-map-scraper",
+            "https://apify.com/hyperbach/google-maps-scraper",
+            "https://apify.com/techforce.global/google-maps-scraper",
+            "https://apify.com/s_actors/google-maps-scraper",
+            "https://apify.com/atomus/google-maps-scraper",
+            "https://apify.com/mu0i/google-maps-scraper",
+            "https://apify.com/aiconsulting/google-maps-scraper",
+            "https://apify.com/microworlds/crawler-google-places",
+            "https://apify.com/compass/google-maps-extractor"
+          ]
+        },
+        {
+          "query": "apify actor for tracking brand mentions",
+          "citations": 28,
+          "hits": [],
+          "urls": [
+            "https://apify.com/zaiq/brand-mention-monitor",
+            "https://apify.com/viralanalyzer/brand-visibility-tracker",
+            "https://apify.com/viralanalyzer/brand-visibility-tracker/api",
+            "https://apify.com/codexrcp/mentions-monitor",
+            "https://apify.com/rt-solutions/ai-brand-visibility-tracker",
+            "https://apify.com/winningsolutions/llm-mentions-index",
+            "https://apify.com/patrikbraborec/brand-mention-monitor",
+            "https://apify.com/santhej/brand-mention-monitor/api",
+            "https://apify.com/amernas/ai-brand-monitor",
+            "https://apify.com/codeclouds/brand-mention-news-monitor",
+            "https://apify.com/johnatan029/brand-news-monitor",
+            "https://apify.com/wisekit/ai-search-visibility-tracker",
+            "https://apify.com/benedictmendoza/ai-search-visibility-tracker",
+            "https://apify.com/aitorsm/ai-visibility-tracker",
+            "https://apify.com/magicfingers/social-listening-intelligence/api",
+            "https://apify.com/gazidev/llm-brand-visibility-tracker",
+            "https://blog.apify.com/measure-llm-brand-visibility/",
+            "https://apify.com/actor-forge/ai-brand-visibility",
+            "https://apify.com/cheapapi/ai-search-visibility-tracker",
+            "https://apify.com/zinin/llm-brand-visibility",
+            "https://apify.com/alpine-data/ai-brand-visibility",
+            "https://apify.com/localwire/ai-brand-visibility",
+            "https://apify.com/blueskyscraper/ai-visibility-tracker",
+            "https://apify.com/foxlabs/ai-brand-monitor",
+            "https://apify.com/lsso/ai-search-visibility-tracker",
+            "https://apify.com/xsi/ai-visibility-tracker",
+            "https://apify.com/betterscaperever/ai-visibility-tracker-scraper",
+            "https://apify.com/khadinakbar/llm-visibility-tracker"
+          ]
+        }
+      ],
+      "runId": "88BrgudyoJlwWNfBc",
+      "costUsd": 0.0005210018475784196
+    }
+  ],
+  "totalCostUsd": 0.034
+}
